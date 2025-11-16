@@ -1,0 +1,5 @@
+{
+  "name": "PROGEN AI: Advanced Text-to-Speech",
+  "description": "An AI-powered application that transforms text into natural-sounding speech using Google's Gemini models. Features include voice selection, AI script generation, and special in-text audio effects like [cough].",
+  "requestFramePermissions": []
+}
